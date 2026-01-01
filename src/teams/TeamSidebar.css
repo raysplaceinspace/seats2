@@ -1,0 +1,12 @@
+.team-sidebar {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.team-sidebar-title {
+    font-size: 120%;
+    font-weight: bold;
+    padding: 1em 0.5em;
+}

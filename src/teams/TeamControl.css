@@ -1,0 +1,61 @@
+.team {
+    --team-color: #4c8;
+
+    display: inline-block;
+    margin: 1em;
+    padding: 1em 2em;
+    background-color: var(--team-color);
+    animation: flash-in 0.5s;
+
+    transition: background-color 0.2s;
+
+    box-shadow: 0.2em 0.2em 0.2em black;
+    border: 1px transparent solid;
+    box-sizing: border-box;
+
+    cursor: pointer;
+    pointer-events: all;
+}
+
+.team.selected {
+    border: 1px #fff4 solid;
+
+    box-shadow: 0 0 2em var(--team-color);
+    background-image: linear-gradient(
+        to bottom,
+        #fff2 0%,
+        #fff2 100%);
+}
+
+.team:hover {
+    border: 1px #fff4 solid;
+
+    box-shadow: 0 0 3em var(--team-color);
+    background-image: linear-gradient(
+        to bottom,
+        #fff4 0%,
+        #fff4 100%);
+}
+
+.team-moved {
+    --team-color: #c97;
+}
+
+.team-has-violations {
+    --team-color: #c48;
+}
+
+.team-name {
+    font-weight: bold;
+}
+
+.team-size {
+    color: #fff8;
+}
+
+@keyframes flash-in {
+    from {
+        background-color: #fff;
+        box-shadow: 0 0 2em #fff;
+    }
+}

@@ -1,0 +1,12 @@
+.area-sidebar {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.area-sidebar-title {
+    font-size: 120%;
+    font-weight: bold;
+    padding: 1em 0.5em;
+}

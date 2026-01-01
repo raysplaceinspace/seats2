@@ -1,0 +1,19 @@
+.team-drop-zone {
+    z-index: 1;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+
+    transition: background-color 0.2s;
+    background-color: #0008;
+    box-sizing: border-box;
+}
+
+.team-drop-zone.dragging-over {
+    background-color: #fff2;
+}

@@ -1,0 +1,52 @@
+import * as s from '../storage.model';
+
+export function generate(): s.Problem {
+    return {
+        areas: [
+            { name: "Level 4", size: 56 },
+            { name: "Level 3", size: 88 },
+            { name: "Level 2", size: 88 },
+            { name: "Level 1", size: 69 },
+        ],
+        teams: [
+            { name: "Routing", size: 14, initial: "Level 3" },
+            { name: "Data Trust", size: 3, initial: "Level 3" },
+            { name: "App Support", size: 7, initial: "Level 4" },
+            { name: "SysAdmins", size: 7, initial: "Level 4" },
+            { name: "DBAs", size: 5, initial: "Level 4" },
+            { name: "Account & Channel", size: 23, initial: "Level 3" },
+            { name: "Maps & Realtime", size: 13, initial: "Level 1" },
+            { name: "Driver & Vehicle", size: 18, initial: "Level 1" },
+            { name: "Analytics", size: 18, initial: "Level 1" },
+            { name: "Compliance", size: 50, initial: "Level 2" },
+            { name: "Assets", size: 15, initial: "Level 1" },
+            { name: "CI/CD", size: 6, initial: "Level 4" },
+            { name: "Performance Engineering", size: 4, initial: "Level 4" },
+            { name: "Platform Architecture", size: 3, initial: "Level 2" },
+            { name: "Platform Engineering", size: 12, initial: "Level 2" },
+            { name: "Geospatial", size: 14, initial: "Level 2" },
+            { name: "Field", size: 29, initial: "Level 3" },
+            { name: "Global IT", size: 3, immovable: true, initial: "Level 1" },
+            { name: "Digital Marketing", size: 11, initial: "Level 3" },
+            { name: "Documentation", size: 3, initial: "Level 4" },
+            { name: "Facilities", size: 2, immovable: true, initial: "Level 4" },
+            { name: "Customer Support", size: 8, immovable: true, initial: "Level 4" },
+            { name: "Gavin", size: 1, initial: "Level 3" },
+            { name: "HR", size: 3, immovable: true, initial: "Level 4" },
+            { name: "Talent", size: 2, immovable: true, initial: "Level 4" },
+        ],
+        pairings: [
+            { teams: ["Field", "Routing"] },
+            { teams: ["Account & Channel", "Maps & Realtime"] },
+            { teams: ["Account & Channel", "Digital Marketing"] },
+            { teams: ["Analytics", "Assets"] },
+            { teams: ["HR", "Talent"] },
+            { teams: ["CI/CD", "Performance Engineering"] },
+            { teams: ["CI/CD", "DBAs"] },
+            { teams: ["CI/CD", "SysAdmins"] },
+            { teams: ["Platform Engineering", "Platform Architecture"] },
+            { teams: ["Platform Engineering", "Geospatial"] },
+            { teams: ["Customer Support", "App Support"] },
+        ],
+    }
+}

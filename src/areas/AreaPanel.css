@@ -1,0 +1,81 @@
+.area {
+    position: relative; /* for drop zone placement */
+    width: 100%;
+    margin: 0;
+
+    display: flex;
+    flex-direction: row;
+
+    align-content: center;
+    align-items: center;
+
+    pointer-events: all;
+
+    transition: background-color 0.2s;
+}
+
+.area.area-over-capacity {
+    background-color: #f482;
+}
+
+.not-dragging .area:hover {
+    background-image: linear-gradient(
+        to bottom,
+        #fff1 0%,
+        #fff0 50%,
+        #fff1 100%);
+}
+
+.area-label {
+    min-height: 7em;
+    min-width: 10vw;
+    margin: 1em;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.area-name-row {
+    font-size: 120%;
+    display: block;
+}
+
+.area-name {
+    font-weight: bold;
+}
+
+.area-label:hover .area-name {
+    color: #4c8;
+    text-shadow: 0 0 1em #4c8;
+}
+
+.area-remaining {
+    display: block;
+    color: #ccc;
+    font-size: 80%;
+}
+
+.area-over-capacity .area-remaining {
+    color: #f48;
+}
+
+.area-teams {
+    flex-grow: 1;
+    min-height: 4em;
+    min-width: 60%;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px #fff2 solid;
+    box-sizing: border-box;
+    margin: 1em;
+    padding: 1em;
+}
+@keyframes violation-flash {
+    from { color: #f48 }
+    to { color: #f6a }
+}

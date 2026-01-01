@@ -1,0 +1,17 @@
+button.solve-btn {
+    min-width: 10em;
+}
+
+button.solve-btn.solving {
+    --btn-color: #555;
+    animation: solving-flash 0.3s alternate linear infinite;
+}
+
+button.solve-btn.solving:hover {
+  --btn-color: #f04;
+}
+
+@keyframes solving-flash {
+    from { opacity: 1 }
+    to { opacity: 0.8 }
+}

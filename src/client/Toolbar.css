@@ -1,0 +1,46 @@
+.toolbar {
+    position: sticky;
+    top: 0;
+
+    background-color: #282c34;
+    z-index: 1;
+    box-shadow: 0 0 0.5em #0004;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.toolbar button {
+    height: 3em;
+    padding: 0.5em 0.75em;
+    margin: 0;
+
+    --glow-color: #0cf;
+}
+
+.app-title {
+    font-weight: bold;
+    font-size: 120%;
+    padding: 0 0.5em;
+}
+
+button.has-people-movement {
+    --btn-color: #c97;
+    --glow-color: #c976;
+}
+
+button.has-violations {
+    --btn-color: #f48;
+    --glow-color: #f486;
+}
+
+button.no-violations {
+    --btn-color: #4c8;
+    --glow-color: #4c86;
+}

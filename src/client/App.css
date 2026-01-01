@@ -1,0 +1,56 @@
+.app {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: row;
+}
+
+.app-content {
+  flex-grow: 1;
+}
+
+.app-sidebar {
+  position: sticky;
+  top: 0;
+
+  min-height: 100%;
+  max-height: 100vh;
+
+  max-width: 30vw;
+  width: 25em;
+  flex-shrink: 0;
+  overflow: hidden;
+
+  transition: max-width 0.2s;
+  background-color: #2e3035;
+}
+
+.app-sidebar.no-sidebar {
+  max-width: 0;
+}
+
+.app-sidebar button.close-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.5em;
+}
+
+.app-navbar {
+  position: sticky;
+  top: 0;
+
+  min-height: 100%;
+  max-height: 100vh;
+  
+  max-width: 25vw;
+  flex-shrink: 0;
+  overflow: hidden;
+
+  transition: max-width 0.2s;
+  background-color: #2e3035;
+}
+
+.app-navbar.no-navbar {
+    max-width: 0;
+}

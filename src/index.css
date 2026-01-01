@@ -1,0 +1,179 @@
+body {
+  min-height: 100vh;
+
+  background-color: #282c34;
+  color: white;
+
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  pointer-events: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+button {
+  --btn-color: #eee;
+  --glow-color: #fff3;
+
+  pointer-events: all;
+  display: block;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  padding: 0;
+  margin: 0;
+  border: none;
+  font-size: 110%;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button.flat-btn {
+  color: var(--btn-color);
+}
+button.flat-btn:hover {
+  text-shadow: 0 0 1em var(--btn-color);
+  box-shadow: 0 0 2em var(--glow-color);
+  background-color: var(--glow-color);
+}
+
+button.raised-btn {
+  --btn-color: #48c;
+
+  background-color: var(--btn-color);
+  box-shadow: 0.2em 0.2em 0.2em #0008;
+}
+button.raised-btn:hover {
+  box-shadow: 0 0 2em var(--btn-color);
+
+  background-image: linear-gradient(
+      to bottom,
+      #fff4 0%,
+      #fff4 100%);
+}
+
+button:disabled.flat-btn {
+  opacity: 0.5;
+}
+
+
+button > svg {
+  padding-right: 0.2em;
+}
+
+button.delete-btn {
+  --btn-color: #555;
+}
+
+button.delete-btn:hover {
+  --btn-color: #f04;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+.field-row {
+  min-height: 3em;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  pointer-events: all;
+  padding: 0;
+}
+
+.field-row:hover {
+  background-color: #fff1;
+}
+
+.field-label {
+  font-weight: bold;
+  text-align: right;
+  margin-left: 0.5em;
+  width: 7em;
+}
+
+.field-unit {
+  display: block;
+  padding: 0;
+  margin-right: 0.5em;
+}
+
+.field-action {
+  color: #fffc;
+  opacity: 0;
+  padding: 0.25em;
+  margin-right: 0.25em;
+}
+
+.field-row:hover .field-action {
+  opacity: 1;
+}
+
+.field {
+  flex-grow: 1;
+
+  color: white;
+  padding: 0.5em;
+  margin: 0.5em;
+}
+
+input {
+  pointer-events: all;
+  background: transparent;
+  border: none;
+  box-sizing: border-box;
+  font-size: 100%;
+  border: 1px transparent solid;
+}
+
+input:hover, input:active {
+  border: 1px #fff2 solid;
+}
+
+select {
+  pointer-events: all;
+  background: transparent;
+  border: none;
+  box-sizing: border-box;
+  font-size: 100%;
+  border: 1px transparent solid;
+}
+
+select:hover, select:active {
+  border: 1px #fff2 solid;
+}
+
+select option {
+  background-color: #282c34;
+  color: white;
+}
+
+.action-row {
+  padding: 1em 0;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.action-row button {
+  padding: 0.5em;
+  margin: 0 0.5em;
+}

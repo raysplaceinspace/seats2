@@ -1,0 +1,25 @@
+.violation {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 1em 1em;
+    box-sizing: border-box;
+
+    font-size: 80%;
+}
+
+.violation:hover {
+    background: #fff1;
+}
+
+.violation-icon {
+    padding: 0 0.5em;
+    color: #f48;
+}
+
+.violation-content {
+    padding: 0 0.5em;
+    flex-grow: 1;
+}
