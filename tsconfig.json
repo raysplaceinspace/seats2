@@ -1,4 +1,9 @@
 {
+  "include": [
+    "src/index.tsx",
+    "src/css.d.ts"
+  ],
+
   // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
     // File Layout
@@ -22,7 +27,6 @@
 
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true,
 
     // Style Options
     // "noImplicitReturns": true,
@@ -41,6 +45,7 @@
     "skipLibCheck": true,
 
     // Custom options
+    "outDir": "./js",
     "strictNullChecks": false,
   }
 }
